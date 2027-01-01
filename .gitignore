@@ -1,0 +1,13 @@
+# Build and test output
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# Local configuration
+.env
+go.work
+go.work.sum
+.idea/
+.vscode/
